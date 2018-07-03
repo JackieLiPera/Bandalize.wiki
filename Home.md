@@ -8,5 +8,5 @@ Welcome to the JamsInTown wiki!
 + [Database Schema](https://github.com/JackieLiPera/JamsInTown/wiki/Database-Schema)
 + Routes
 + Sample State
-+ Component Hierarchy
++ [Component Hierarchy](https://github.com/JackieLiPera/JamsInTown/wiki/Component-Hierarchy)
 + Wireframes
