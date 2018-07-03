@@ -6,7 +6,7 @@ Welcome to the JamsInTown wiki!
 
 + [MVP List](https://github.com/JackieLiPera/JamsInTown/wiki/Component-Hierarchy)
 + [Database Schema](https://github.com/JackieLiPera/JamsInTown/wiki/Database-Schema)
-+ Routes
++ [Routes](https://github.com/JackieLiPera/JamsInTown/wiki/Routes)
 + Sample State
 + [Component Hierarchy](https://github.com/JackieLiPera/JamsInTown/wiki/Component-Hierarchy)
 + Wireframes
