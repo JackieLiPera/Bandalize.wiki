@@ -4,7 +4,7 @@ Welcome to the JamsInTown wiki!
 
 [JamsInTown Heroku]
 
-+ MVP List
++ [MVP List](https://github.com/JackieLiPera/JamsInTown/wiki/Component-Hierarchy)
 + Database Schema
 + Routes
 + Sample State
