@@ -2,8 +2,8 @@ JamsInTown, a BandsInTown clone, is a "platform where artists and fans connect".
 
 # 1. Hosting on Heroku 
 
-# 2. New account Creation & Login
-* Users can sign up, sign in, log out
+# 2. New Account Creation & Login
+* Users can sign up, sign in & log out
 
 # 3. JamsInTown Home View
 * Logged in users can view popular events in the user’s area
