@@ -20,7 +20,7 @@
   + Route: session/new + session/create
     + State: errors.login
 
-
+https://imgur.com/uKGQvjJ
 
 ** Main View Page
 
@@ -36,7 +36,6 @@
   + not sure this will be implemented
 
 [[https://imgur.com/149Cvfy]]
-<a href="https://imgur.com/149Cvfy"><img src="https://i.imgur.com/149Cvfy.jpg" title="source: imgur.com" /></a>
 
 
 ** Artist View Page
