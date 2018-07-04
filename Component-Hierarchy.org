@@ -20,6 +20,8 @@
   + Route: session/new + session/create
     + State: errors.login
 
+
+
 ** Main View Page
 
 + Event Index Container + Event Index
@@ -32,6 +34,7 @@
   + not sure this will be implemented
 + Genre Index Container
   + not sure this will be implemented
+
 
 ** Artist View Page
 
