@@ -1,6 +1,7 @@
 ** Functional Component Hierarchy
 
-+ Root 
+* Root
+   *`hi`
    + App
      + Nav Bar 
      + Main View
