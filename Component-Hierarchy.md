@@ -2,17 +2,17 @@
 
 * Root
    + App
-     + Nav Bar 
+     + Header 
      + Main View
      + Footer 
 
-** Nav Bar 
+** Header
 
-+ Nav Bar
++ Header
   + Logo 
   + Search bar 
   + User authentication --> Session button container/ session button
-     + State: `session`
+     + State: session
 
 ** Session 
 
