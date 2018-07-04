@@ -35,6 +35,8 @@
 + Genre Index Container
   + not sure this will be implemented
 
+[[https://imgur.com/149Cvfy]]
+
 
 ** Artist View Page
 
