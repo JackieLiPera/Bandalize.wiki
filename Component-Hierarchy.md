@@ -1,20 +1,29 @@
-Bluebird, a Twitter clone, is a social media application that allows users to publicly share short snippets of text that can be viewed and liked by other users.
+JamsInTown, a BandsInTown clone, is a "platform where artists and fans connect". The site allows users to receive notifications about tours and bands playing in the user’s area.
 
 # 1. Hosting on Heroku 
+
 # 2. New account creation, login,
 * Users can sign up, sign in, log out
-* Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
-# 3. Chirps
-* Logged in users can create chirps
-* Users can view a list chirps
-* Logged in users can edit existing chirps
-# 4. Likes
-* Logged in users can 'like' chirps
-* The like count is displayed for each chirp
-# 5. Dashboard and Profile 
-* Users have a private dashboard of other user's chirps
-* Users have a public profile of their own chirps
-# 6. Search Users (04/12/2018, 1 day)
-* Users can search for other users through text to see that user's profile
-# 7. Production README (04/13/2018, 0.5 days)
+
+# 3. JamsInTown Home View
+* Logged in users can view popular events in the user’s area
+* Users can view recent news articles relevant to music and pop culture
+
+# 4. Users Home View Search
+* Logged in users can search events in their area
+* Event searches can be narrowed down by date/genre/available tickets/number of RSVPS
+
+# 5. User View Page 
+* Users can view their tracked artists
+* Users can view which of their favorite artists are currently on tour
+* Users can view tracked artist events in their area
+* Users can view their RSVPs
+
+# 6. Artist View Page 
+* Artist has a profile image/ # of trackers / whether or not they are on tour
+* Displays artists current tour if there is one 
+* Displays icons of related artists
+
+BONUS- Linked streaming
+
+# 7. Production README 
