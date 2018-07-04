@@ -1,7 +1,6 @@
 ** Functional Component Hierarchy
 
 * Root
-   *`hi`
    + App
      + Nav Bar 
      + Main View
@@ -13,7 +12,7 @@
   + Logo 
   + Search bar 
   + User authentication --> Session button container/ session button
-     + State: session
+     + State: `session`
 
 ** Session 
 
