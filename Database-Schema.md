@@ -28,7 +28,7 @@
 | updated_at  | date time |  not null     |
 
 * Index on name, tracker_id
-* An `Artist` has many `User` who track the artist (`tracker_id`)
+* An `Artist` has many `User`s who track the artist (`tracker_id`)
 * Does artist name need to be unique?
 
 ## Events
@@ -47,7 +47,7 @@
 | updated_at  | date time |  not null     |
 
 * index on user_id, artist_id
-* `Event` has many `User` who RSVP (`user_id`)
+* `Event` has many `User`s who RSVP (`user_id`)
 * `Event` belongs to an `Artist` (`artist_id`)
 
 ## RSVPs
