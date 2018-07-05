@@ -43,10 +43,6 @@
         id: 11,
         email: "jac.lipera@gmail.com",
       },
-      2: {
-        id: 25,
-        email: "leanpancake@live.com"
-      }
     }
   },
   ui: {
