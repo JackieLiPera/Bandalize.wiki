@@ -22,12 +22,14 @@
 | name  | string |    not null, indexed   |
 | image_url  | string| not null           |
 | on tour      | boolean| not null        |
+| event_id | integer |                    |
 | tracker_id | integer | not null, indexed|
 | created_at  | date time|  not null      |
 | updated_at  | date time |  not null     |
 
 * Index on name, tracker_id
 * An `Artist` has many `User`s who track the artist (`tracker_id`)
+* An `Artist` can have many `Event`s but doesn't have to if they are not on tour
 * Does artist name need to be unique?
 
 ## Events
