@@ -50,10 +50,8 @@
 | ------------- | ------------|-----------|
 | id | integer | not null, primary key    | 
 | name | string  | not null               |
-| latitude | string  | not null           |
-| longitude | string  | not null          |
+| address | string| not null              |
 | city | string  | not null               |
-| region | string  | not null             | 
 | country | string  | not null            |
 
 * a `Venue` has many `Event`s
