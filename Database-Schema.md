@@ -28,7 +28,7 @@
 | updated_at  | date time |  not null     |
 
 * index on name, tracker_id
-* tracker_id references `User` who tracks the artist
+* An artist has many `User` who track the artist (`tracker_id`)
 
 ## Events
 
