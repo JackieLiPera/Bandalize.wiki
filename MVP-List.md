@@ -11,6 +11,7 @@ JamsInTown, a BandsInTown clone, is a "platform where artists and fans connect".
 
 ##  4. Users Home View Search
 * Logged in users can search events in their area
+* Logged in users can search artists 
 * Event searches can be narrowed down by date/genre/available tickets/number of RSVPS
 
 ##  5. User View Page 
