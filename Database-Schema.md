@@ -8,7 +8,6 @@
 | email | string|not null, indexed, unique|
 | password digest  | string| not null     |
 | session token | string| not null, indexed, unique  |
-| image_url | string| not null            |
 | created_at  | date time|  not null      |
 | updated_at  | date time |  not null     |
 
