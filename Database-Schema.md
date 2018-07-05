@@ -37,7 +37,7 @@
 |  Column Name  |  Data Type  |  Details  |
 | ------------- | ------------|-----------|
 | id| integer  | not null, primary key    |
-| date     | datetime |    not null       |
+| date     | date |    not null       |
 | time  | datetime |    not null          |
 | venue  | string | not null              |
 | location  | string |    not null        |
