@@ -3,20 +3,18 @@
     events: {
       1: {
         id: 1,
-        artist: 468,
+        artistId: 468,
         date: 2018-07-08 ,
         time: 19:30:00,
-        venue: Madison Square Garden,
-        location: New York, New York,
+        venueId: 56,
         attending: [...userIds]
       },
       2: {
         id: 2,
-        artist: 468,
+        artistId: 468,
         date: 2018-07-09 ,
         time: 20:30:00,
-        venue: Forrest Hills Stadium,
-        location: Queens, New York,
+        venueId: 293,
         attending: [...userIds]
       }
     },
@@ -26,6 +24,7 @@
         name: "Red Hot Chili Peppers",
         img_url: "https://i.imgur.com/i2AgQAO.jpg",
         on_tour: false,
+        genre: rock,
         trackers: [...userIds], 
         events: [...eventIds]
       },
@@ -34,6 +33,7 @@
         name: "Rainbow Kitten Surprise",
         img_url: "https://i.imgur.com/djnDlGJ.jpg",
         on_tour: true,
+        genre: alternative,
         trackers: [...userIds],
         events: [...eventIds]
       }
@@ -42,7 +42,25 @@
       1: {
         id: 1,
         email: "jac.lipera@gmail.com",
-      },
+      }
+    }
+    venues: {
+      1: {
+       id: 56, 
+       name: Madison Square Garden,
+       address: 4 Pennsylvania Plaza,  
+       city: New York, 
+       state: New York, 
+       country: United States
+      }
+     2: {
+       id: 293, 
+       name: Forrest Hills Stadium,
+       address: 1 Tennis Pl,  
+       city: Forrest Hills, 
+       state: New York, 
+       country: United States
+      }
     }
   },
   ui: {
