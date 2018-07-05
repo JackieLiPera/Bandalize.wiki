@@ -22,7 +22,7 @@ JamsInTown, a BandsInTown clone, is a "platform where artists and fans connect".
 
 ##  6. Artist View Page 
 * Artist has a profile image/ # of trackers / whether or not they are on tour
-* Displays artists current tour dates if there is one 
+* Displays artists current tour dates if they are on tour
 
 BONUS- Linked streaming
 
