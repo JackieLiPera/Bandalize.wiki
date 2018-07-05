@@ -1,0 +1,57 @@
+`{
+  entities: {
+    events: {
+      1: {
+        id: 1,
+        artist: 468,
+        date: 2018-07-08 ,
+        time: 19:30:00,
+        venue: Madison Square Garden,
+        location: New York, New York,
+        attending: [...userIds]
+      },
+      2: {
+        id: 2,
+        artist: 468,
+        date: 2018-07-09 ,
+        time: 20:30:00,
+        venue: Forrest Hills Stadium,
+        location: Queens, New York,
+        attending: [...userIds]
+      }
+    },
+    artists: {
+      1: {
+        id: 124,
+        name: "Red Hot Chili Peppers",
+        img_url: "https://i.imgur.com/i2AgQAO.jpg",
+        on_tour: false,
+        trackers: [...userIds]
+      },
+      2: {
+        id: 468,
+        name: "Rainbow Kitten Surprise",
+        img_url: "https://i.imgur.com/djnDlGJ.jpg",
+        on_tour: true,
+        trackers: [...userIds]
+      }
+    },
+    users: {
+      1: {
+        id: 11,
+        email: "jac.lipera@gmail.com",
+      },
+      2: {
+        id: 25,
+        email: "leanpancake@live.com"
+      }
+    }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"]
+  },
+  session: { currentUserId: 25 }
+}`
