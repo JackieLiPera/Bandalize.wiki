@@ -26,34 +26,37 @@
 | created_at  | datetime|  not null      |
 | updated_at  | datetime |  not null     |
 
-* Index on name, tracker_id
+* Index on name
 * An `Artist` can have many `Event`s but doesn't have to if they are not on tour
-* Does artist name need to be unique?
 
 ## Events
 
 |  Column Name  |  Data Type  |  Details  |
 | ------------- | ------------|-----------|
 | id| integer  | not null, primary key    |
-| date     | date |    not null       |
+| date     | date |    not null           |
 | time  | datetime |    not null          |
-| venue_id  | string | not null              |
-| location  | string |    not null        |
-| artist_id | integer | not null, indexed, foreign key |
+| venue_id  | string | not null, indexed, foreign key|
+| artist_id | integer | not null, indexed, foreign key|
 | created_at  | datetime|  not null      |
 | updated_at  | datetime |  not null     |
 
-* index on user_id, artist_id
-* `Event` belongs to an `Artist` (`artist_id`)
+* index on artist_id, venue_id
+* `Event` belongs to an `Artist` and `Venue`
 
 ## Venues
 
 |  Column Name  |  Data Type  |  Details  |
 | ------------- | ------------|-----------|
-| event_id | integer  | not null          |
-| created_at | datetime  | not null       |
+| id | integer | not null, primary key    | 
+| name | string  | not null               |
+| latitude | string  | not null           |
+| longitude | string  | not null          |
+| city | string  | not null               |
+| region | string  | not null             | 
+| country | string  | not null            |
 
-* Venue has many `events`
+* a `Venue` has many `Event`s
 
 ## RSVPs
 
