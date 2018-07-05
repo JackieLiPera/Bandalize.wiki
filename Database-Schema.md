@@ -57,7 +57,7 @@
 | user_id | integer  | not null           |
 | event_id  | datetime |    not null      |
 | time  | datetime |    not null          |
-| venue  | string | not null              |
+
 
 * An `Event` has many `RSVP`s
 * An `RSVP` belongs to a `User`
