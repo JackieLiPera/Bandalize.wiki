@@ -37,7 +37,7 @@
 | id| integer  | not null, primary key    |
 | date     | date |    not null       |
 | time  | datetime |    not null          |
-| venue  | string | not null              |
+| venue_id  | string | not null              |
 | location  | string |    not null        |
 | artist_id | integer | not null, indexed, foreign key |
 | created_at  | datetime|  not null      |
@@ -45,6 +45,15 @@
 
 * index on user_id, artist_id
 * `Event` belongs to an `Artist` (`artist_id`)
+
+## Venues
+
+|  Column Name  |  Data Type  |  Details  |
+| ------------- | ------------|-----------|
+| event_id | integer  | not null          |
+| created_at | datetime  | not null       |
+
+* Venue has many `events`
 
 ## RSVPs
 
