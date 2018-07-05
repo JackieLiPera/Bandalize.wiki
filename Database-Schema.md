@@ -5,15 +5,15 @@
 |  Column Name  |  Data Type  |  Details  |
 | ------------- | ------------|-----------|
 | id| integer |not null, primary key      |
-| email  | string|not null, indexed, unique |
+| email | string|not null, indexed, unique|
 | password digest  | string| not null     |
 | session token | string| not null, indexed, unique  |
 | image_url | string| not null            |
 | created_at  | date time|  not null      |
 | updated_at  | date time |  not null     |
 
-* index on email, unique: true
-* index on session_token, unique: true
+* Index on email, unique: true
+* Index on session_token, unique: true
 
 ## Artists
 
@@ -27,8 +27,9 @@
 | created_at  | date time|  not null      |
 | updated_at  | date time |  not null     |
 
-* index on name, tracker_id
-* An artist has many `User` who track the artist (`tracker_id`)
+* Index on name, tracker_id
+* An `Artist` has many `User` who track the artist (`tracker_id`)
+* Does artist name need to be unique?
 
 ## Events
 
@@ -45,9 +46,9 @@
 | created_at  | date time|  not null      |
 | updated_at  | date time |  not null     |
 
-* index on name, tracker_id
-* Event has many `User` who RSVP (`user_id`)
-* Event belongs to an `Artist` (`artist_id`)
+* index on user_id, artist_id
+* `Event` has many `User` who RSVP (`user_id`)
+* `Event` belongs to an `Artist` (`artist_id`)
 
 ## RSVPs
 
@@ -58,8 +59,8 @@
 | time  | datetime |    not null          |
 | venue  | string | not null              |
 
-* An `Event` has many RSVPs
-* An RSVP belongs to a `User`
+* An `Event` has many `RSVP`s
+* An `RSVP` belongs to a `User`
 
 ## Tracked Artists
 
@@ -68,5 +69,5 @@
 | user_id | integer  | not null           |
 | artist_id  | datetime |    not null     |
 
-* An `Artist` has many trackers
-* A `User` tracks many artists
+* An `Artist` has many trackers (`User`)
+* A `User` tracks many `Artist`s
