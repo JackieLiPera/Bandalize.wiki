@@ -85,4 +85,4 @@
      + ArtistSearchIndexItem
      + State: none (will be made with separate ajax)
 
-[Imgur](https://i.imgur.com/7vnDL9u.png)
+[[https://i.imgur.com/fH9XN8r.png]]
