@@ -52,6 +52,7 @@
 | name | string  | not null               |
 | address | string| not null              |
 | city | string  | not null               |
+| state | string| not null                | 
 | country | string  | not null            |
 
 * a `Venue` has many `Event`s
