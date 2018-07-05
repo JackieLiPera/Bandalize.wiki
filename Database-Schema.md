@@ -39,7 +39,6 @@
 | time  | datetime |    not null          |
 | venue  | string | not null              |
 | location  | string |    not null        |
-| on tour | boolean | not null            |
 | user_id | integer | not null, indexed   |
 | artist_id | integer | not null, indexed |
 | created_at  | date time|  not null      |
