@@ -26,14 +26,16 @@
         name: "Red Hot Chili Peppers",
         img_url: "https://i.imgur.com/i2AgQAO.jpg",
         on_tour: false,
-        trackers: [...userIds]
+        trackers: [...userIds], 
+        events: [...eventIds]
       },
       2: {
         id: 468,
         name: "Rainbow Kitten Surprise",
         img_url: "https://i.imgur.com/djnDlGJ.jpg",
         on_tour: true,
-        trackers: [...userIds]
+        trackers: [...userIds],
+        events: [...eventIds]
       }
     },
     users: {
