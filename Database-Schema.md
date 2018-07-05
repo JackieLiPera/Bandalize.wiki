@@ -8,8 +8,8 @@
 | email | string|not null, indexed, unique|
 | password digest  | string| not null     |
 | session token | string| not null, indexed, unique  |
-| created_at  | date time|  not null      |
-| updated_at  | date time |  not null     |
+| created_at  | datetime|  not null      |
+| updated_at  | datetime |  not null     |
 
 * Index on email, unique: true
 * Index on session_token, unique: true
@@ -24,8 +24,8 @@
 | on tour      | boolean| not null        |
 | event_id | integer |                    |
 | tracker_id | integer | not null, indexed|
-| created_at  | date time|  not null      |
-| updated_at  | date time |  not null     |
+| created_at  | datetime|  not null      |
+| updated_at  | datetime |  not null     |
 
 * Index on name, tracker_id
 * An `Artist` has many `User`s who track the artist (`tracker_id`)
@@ -43,8 +43,8 @@
 | location  | string |    not null        |
 | user_id | integer | not null, indexed   |
 | artist_id | integer | not null, indexed |
-| created_at  | date time|  not null      |
-| updated_at  | date time |  not null     |
+| created_at  | datetime|  not null      |
+| updated_at  | datetime |  not null     |
 
 * index on user_id, artist_id
 * `Event` has many `User`s who RSVP (`user_id`)
@@ -56,7 +56,8 @@
 | ------------- | ------------|-----------|
 | user_id | integer  | not null           |
 | event_id  | datetime |    not null      |
-| time  | datetime |    not null          |
+| created_at | datetime  | not null       |
+| event_id  | datetime |    not null      |
 
 
 * An `Event` has many `RSVP`s
