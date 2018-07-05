@@ -54,7 +54,6 @@
 + BONUS : Streaming Container 
 
 [[https://i.imgur.com/7vnDL9u.png?2]]
-
 ** User View Page
 
 + Tracked Artist Events Container 
