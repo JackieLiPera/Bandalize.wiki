@@ -54,6 +54,8 @@
 | city | string  | not null               |
 | state | string| not null                | 
 | country | string  | not null            |
+| latitude | string| not null             | 
+| longitude | string  | not null          |
 
 * a `Venue` has many `Event`s
 
