@@ -36,9 +36,8 @@
 
 ## Front End Routes 
 
-/ - splash page
-/feed - event feed, homepage
-/users/:userId - user page
-/artists/:artistId - artist page
-/events/:eventId - event page
-/venues/:venueId - venue page
+* / - event feed, homepage
+* /users/:userId - user page
+* /artists/:artistId - artist page
+* /events/:eventId - event page
+* /venues/:venueId - venue page
