@@ -19,6 +19,7 @@
 
 ### Users 
 `GET /api/users/:id` - returns user show page
+`POST /api/users/:id` - returns user edit page 
 
 ### Session
 * Modal?
