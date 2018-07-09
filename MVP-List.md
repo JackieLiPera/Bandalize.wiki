@@ -1,11 +1,11 @@
-JamsInTown, a BandsInTown clone, is a "platform where artists and fans connect". The site allows users to receive notifications about tours and bands playing in the user’s area.
+Bandalize, a BandsInTown clone, is a "platform where artists and fans connect". The site allows users to receive notifications about tours and bands playing in the user’s area.
 
 ##  1. Hosting on Heroku 
 
 ##  2. New Account Creation & Login
 * Users can sign up, sign in & log out
 
-##  3. JamsInTown Home View
+##  3. Bandalize Home View
 * Logged in users can view popular events in the user’s area
 * Users can view recent news articles relevant to music and pop culture
 
