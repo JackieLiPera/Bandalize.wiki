@@ -15,8 +15,6 @@ Bandalize, a BandsInTown clone, is a "platform where artists and fans connect". 
 * Artist has a profile image/ # of trackers / whether or not they are on tour
 * Displays artists current tour dates if they are on tour
 
-BONUS- Linked streaming
-
 ## 5. Venue View Page
 * Venue has location information including a map 
 * Displays an index of upcoming events
@@ -31,3 +29,5 @@ BONUS- Linked streaming
 * Event searches can be narrowed down by date/genre/available tickets/number of RSVPS
 
 ##  8. Production README 
+##  9. BONUS 
+* Linked streaming on Artist View Page
