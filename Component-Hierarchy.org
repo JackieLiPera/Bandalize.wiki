@@ -43,10 +43,10 @@
   + Route: artist/:artistId
   + State: artists[:id]
   + Components: 
-     + ArtistIndexItem 
+     + ArtistIndexItem - includes artist image
      + Artist Track Button
 + Artist Event Container
-  + Route: artists/:artistId 
+  + Route: artists/
   + State: artists[:id], events[:id]
   + Components: 
      + EventIndexItem 
@@ -73,6 +73,19 @@
     + RSVPedEventIndexItem
 
 [[https://i.imgur.com/PE2iFzw.png]]
+
+** Venue View Page
+
++ Venue Show Container 
+  + Route: venues/:venueId
+  + State: venue[:id]
+  + Components: 
+     + VenueIndexItem - includes map
++ Venue Event Container
+  + Route: venues/ 
+  + State: events[:id]
+  + Components: 
+     + EventIndexItem 
 
 ** Artist Search
 
