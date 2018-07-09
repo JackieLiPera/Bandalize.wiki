@@ -26,4 +26,8 @@ Bandalize, a BandsInTown clone, is a "platform where artists and fans connect". 
 
 BONUS- Linked streaming
 
-##  7. Production README 
+## 7. Venue View Page
+* Venue has location information including a map 
+* Displays an index of upcoming events
+
+##  8. Production README 
