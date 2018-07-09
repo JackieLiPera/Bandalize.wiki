@@ -2,7 +2,7 @@ Welcome to the Bandalize wiki!
 
 #Bandalize Proposal
 
-[JamsInTown Heroku]
+[Bandalize Heroku]
 
 + [MVP List](https://github.com/JackieLiPera/Bandalize/wiki/Component-Hierarchy)
 + [Component Hierarchy with Wireframes](https://github.com/JackieLiPera/Bandalize/wiki/Component-Hierarchy)
