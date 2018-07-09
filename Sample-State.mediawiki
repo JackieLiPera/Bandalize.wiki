@@ -68,7 +68,9 @@
     login: ["Incorrect username/password combination"]
   },
   session: { 
-    currentUserId: 1, 
-    currentUserEmail: 'jac.lipera@gmail.com'
+    currentUser: {
+       id: 1, 
+       email: 'jac.lipera@gmail.com'
+    } 
   }
 }`
