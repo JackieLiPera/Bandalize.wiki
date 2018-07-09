@@ -1,9 +1,5 @@
 Welcome to the Bandalize wiki!
 
-#Bandalize Proposal
-
-[Bandalize Heroku]
-
 + [MVP List](https://github.com/JackieLiPera/Bandalize/wiki/Component-Hierarchy)
 + [Component Hierarchy with Wireframes](https://github.com/JackieLiPera/Bandalize/wiki/Component-Hierarchy)
 + [Database Schema](https://github.com/JackieLiPera/Bandalize/wiki/Database-Schema)
