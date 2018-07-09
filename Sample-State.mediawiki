@@ -70,7 +70,9 @@
   session: { 
     currentUser: {
        id: 1, 
-       email: 'jac.lipera@gmail.com'
+       email: 'jac.lipera@gmail.com', 
+       tracking: [...artistIds], 
+       rsvps: [...eventIds]
     } 
   }
 }`
