@@ -20,7 +20,7 @@
   + Route: session/new + session/create
     + State: errors.login
 
-[[https://i.imgur.com/uKGQvjJ.jpg]]
+[[https://i.imgur.com/CZuKprW.jpg]]
 
 ** Main View Page
 
@@ -35,7 +35,7 @@
 + Genre Index Container
   + not sure this will be implemented
 
-[[https://i.imgur.com/fH9XN8r.png]]
+[[https://i.imgur.com/4dMs7ms.jpg]]
 
 ** Artist View Page
 
@@ -53,7 +53,9 @@
      + RSVP button 
 + BONUS : Streaming Container 
 
-[[https://i.imgur.com/7vnDL9u.png?2]]
+[[https://i.imgur.com/qiohugT.jpg]]
+
+
 ** User View Page
 
 + Tracked Artist Events Container 
@@ -72,7 +74,7 @@
   + Component: 
     + RSVPedEventIndexItem
 
-[[https://i.imgur.com/PE2iFzw.png]]
+[[https://i.imgur.com/tXO4rdE.jpg]]
 
 ** Venue View Page
 
@@ -87,6 +89,8 @@
   + Components: 
      + EventIndexItem 
 
+[[https://i.imgur.com/Qyxmhc3.jpg]]
+
 ** Artist Search
 
   + Artist Search Container + Artist search index 
@@ -95,4 +99,4 @@
      + ArtistSearchIndexItem
      + State: none (will be made with separate ajax)
 
-[[https://i.imgur.com/hDISXog.jpg]]
+[[https://i.imgur.com/Vy258hk.jpg]]
