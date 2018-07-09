@@ -1,6 +1,6 @@
 Welcome to the Bandalize wiki!
 
-+ [MVP List](https://github.com/JackieLiPera/Bandalize/wiki/Component-Hierarchy)
++ [MVP List](https://github.com/JackieLiPera/Bandalize/wiki/MVP-List)
 + [Component Hierarchy with Wireframes](https://github.com/JackieLiPera/Bandalize/wiki/Component-Hierarchy)
 + [Database Schema](https://github.com/JackieLiPera/Bandalize/wiki/Database-Schema)
 + [Routes](https://github.com/JackieLiPera/Bandalize/wiki/Routes)
