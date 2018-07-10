@@ -12,7 +12,6 @@
 | updated_at  | datetime |  not null     |
 
 * Index on email, unique: true
-* Index on session_token, unique: true
 
 ## Artists
 
