@@ -6,10 +6,10 @@ Bandalize, a BandsInTown clone, is a "platform where artists and fans connect". 
 * Users can sign up, sign in & log out
 
 ##  3. User View Page 
-* Users can view their tracked artists
-* Users can view which of their favorite artists are currently on tour
-* Users can view tracked artist events in their area
-* Users can view their RSVPs
+* User can view their tracked artists
+* User can view which of their favorite artists are currently on tour
+* User can view tracked artist events in their area
+* User can view their RSVPs
 
 ##  4. Artist View Page 
 * Artist has a profile image/ # of trackers / whether or not they are on tour
