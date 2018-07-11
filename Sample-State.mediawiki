@@ -68,8 +68,9 @@
     currentUser: {
        id: 1, 
        email: 'jac.lipera@gmail.com', 
-       tracking: [...artistIds], 
-       rsvps: [...eventIds]
+       trackedArtists: [...artistIds], 
+       rsvps: [...eventIds], 
+       trackedEvents: [...eventIds]
     } 
   }
 }`
