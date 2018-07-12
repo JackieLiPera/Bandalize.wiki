@@ -33,10 +33,10 @@
 |  Column Name  |  Data Type  |  Details  |
 | ------------- | ------------|-----------|
 | id| integer  | not null, primary key    |
-| date     | date |    not null           |
-| time  | datetime |    not null          |
+| event_on     | datetime |    not null           |
 | venue_id  | string | not null, indexed, foreign key|
 | artist_id | integer | not null, indexed, foreign key|
+| name | string | optional |
 | created_at  | datetime|  not null      |
 | updated_at  | datetime |  not null     |
 
